@@ -14,23 +14,23 @@ I like optimising my setup for speed and ease of use.
 | ----------------- | ---------------------- |
 | OS                | Arch Linux             |
 | Editor            | Neovim                 |
-| Window Manager    | dwm (dwmblocks, dmenu) |
+| Window Manager    | bspwm (polybar, dmenu) |
 | Terminal Emulator | alacritty, st          |
 | Shell             | bash                   |
-| Media Player      | mpv, moc               |
+| Media Player      | mpv                    |
 | Window System     | X                      |
 | Notifications     | dunst                  |
 | Compositor        | picom                  |
 | Multimedia        | pipewire               |
-| Lockscreen        | slock                  |
+| Key Binding       | sxhkd                  |
 
 ## Replication
 
 before using the dotfiles, you need the following
 
--   how to configure Arch? check out my [notes](https://github.com/AyushmanTripathy/notes/blob/master/linux/linux_setup.md)
--   my patched versions of [dwm](https://github.com/AyushmanTripathy/dwm), [dwmblocks](https://github.com/AyushmanTripathy/dmenu) and [dwmblocks](https://github.com/AyushmanTripathy/dwmblocks).
--   [my local bin](https://github.com/AyushmanTripathy/bin)
+- how to configure Arch? check out my [notes](https://github.com/AyushmanTripathy/notes/blob/master/linux/linux_setup.md)
+- my patched versions of [dwm](https://github.com/AyushmanTripathy/dwm), [dwmblocks](https://github.com/AyushmanTripathy/dmenu) and [dwmblocks](https://github.com/AyushmanTripathy/dwmblocks).
+- [my local bin](https://github.com/AyushmanTripathy/bin)
 
 this repo comes with a `dots` script, used to backup files and push to the repo
 below command will retrive all the files in the `list.txt` file
@@ -49,5 +49,5 @@ for doing a backup of you dotfiles do
 
 #### FAQs
 
--   how to configure Neovim? see [here](./backups/nvim/Readme.md)
--   problems with keybindings? use the buitin `get-help` command
+- how to configure Neovim? see [here](./backups/nvim/Readme.md)
+- problems with keybindings? use the buitin `get-help` command
