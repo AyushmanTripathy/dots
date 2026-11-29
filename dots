@@ -10,11 +10,11 @@ push_to_git(){
   git commit -m "backup $(date)"
   git push -u origin master
 
-  cd $HOME/.local/bin
-  update-remote
-  git add .
-  git commit -m "backup $(date)"
-  git push -u origin master
+  #cd $HOME/.local/bin
+  #update-remote
+  #git add .
+  #git commit -m "backup $(date)"
+  #git push -u origin master
 }
 
 error(){
